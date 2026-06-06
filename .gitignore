@@ -1,0 +1,7 @@
+# PyEvren
+node_modules/
+.cache/
+dist/
+.npm-tmp/
+*.log
+.DS_Store

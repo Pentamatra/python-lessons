@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PyEvren — Python'u oyun gibi öğren. Hikaye odaklı, interaktif, tarayıcıda gerçek Python çalıştırma.">
+  <meta name="theme-color" content="#0a0a0f">
+  <title>PyEvren — Python Öğrenme Evreni</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="node_modules/lenis/dist/lenis.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌌</text></svg>">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./node_modules/three/build/three.module.js",
+      "three/addons/": "./node_modules/three/examples/jsm/",
+      "gsap": "./node_modules/gsap/index.js",
+      "lenis": "./node_modules/lenis/dist/lenis.mjs"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-spinner"></div>
+    <p class="loading-text">PyEvren yükleniyor...</p>
+    <p class="loading-sub">Three.js · GSAP · Pyodide</p>
+    <div class="loading-bar"><div id="loading-bar-fill" class="loading-bar-fill"></div></div>
+    <p id="loading-status" class="loading-status">Python motoru hazırlanıyor...</p>
+  </div>
+
+  <div id="app"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
